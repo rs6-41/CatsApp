@@ -1,28 +1,30 @@
 # CatsApp - 猫専用SNS
 
+[![iOS 17.4 以上](https://img.shields.io/badge/iOS-17.4%2B-24292F?logo=apple&logoColor=white&labelColor=666666&color=444444)](Client/README.md) [![Swift](https://img.shields.io/badge/Swift-5-0066CC?logo=swift&logoColor=white&labelColor=F05138&color=444444)](Client/CatsApp/Presentation/) [![SwiftUI](https://img.shields.io/badge/SwiftUI-0066CC?logo=swift&logoColor=white&color=007AFF)](Client/CatsApp/Presentation/) [![Java 17](https://img.shields.io/badge/Java-17-B45309?logo=openjdk&logoColor=white&labelColor=ED8B00&color=444444)](Backend/pom.xml) [![MySQL 8.4](https://img.shields.io/badge/MySQL-8.4-4479A1?logo=mysql&logoColor=white&labelColor=00758F&color=444444)](docker/README.md) [![Docker Compose](https://img.shields.io/badge/Docker_Compose-1769AA?logo=docker&logoColor=white&color=1D63ED)](compose.yaml)
+
 CatsApp は、猫の写真を投稿してタイムラインで共有できる iPhone・iPad 向けの SNS です。
 
 ## 実装内容
 
 ### 生成AI
 
-- ✅ 生成AIで投稿文を「猫語」に変換し、タイトルと本文を自動生成
-- ✅ サーバー経由のChatGPT連携と、AppleのFoundation Modelsを使ったローカル処理
+- 生成AIで投稿文を「猫語」に変換し、タイトルと本文を自動生成
+- サーバー経由のChatGPT連携と、AppleのFoundation Modelsを使ったローカル処理
 
 ### iOSアプリ
 
-- ✅ Appleのヒューマンインターフェイスガイドライン（HIG）に準拠したSwiftUIの画面設計
-- ✅ Swiftの非同期処理を使ったAPIとのデータ送受信
-- ✅ アーキテクチャ：MVVMモデルの採用
-- ✅ アクセシビリティ：VoiceOver、Dynamic Type、コントラスト設定に対応
-- ✅ ローカライズ：日本語・英語・中国語対応
+- Appleのヒューマンインターフェイスガイドライン（HIG）に準拠したSwiftUIの画面設計
+- Swiftの非同期処理を使ったAPIとのデータ送受信
+- アーキテクチャ：MVVMモデルの採用
+- アクセシビリティ：VoiceOver、Dynamic Type、コントラスト設定に対応
+- ローカライズ：日本語・英語・中国語対応
 
 ### バックエンド
 
-- ✅ Java Servlet製APIでiOSアプリと通信
-- ✅ MySQLによるデータ保存
-- ✅ 投稿画像のリサイズ・圧縮、サーバーへの保存・配信までを実装
-- ✅ DockerでJavaとSQLの初期構築を自動化
+- Java Servlet製APIでiOSアプリと通信
+- MySQLによるデータ保存
+- 投稿画像のリサイズ・圧縮、サーバーへの保存・配信までを実装
+- DockerでJavaとSQLの初期構築を自動化
 
 ### 技術スタック
 
