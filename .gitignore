@@ -1,0 +1,34 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+
+# Java / Maven / Eclipse
+/Backend/build/
+/Backend/target/
+/Backend/.classpath
+/Backend/.project
+/Backend/.settings/
+*.class
+*.war
+
+# Local database and Firebase configuration
+/Backend/src/main/webapp/WEB-INF/web.xml
+firebase-service-account*.json
+/SQL/CatsApp.sql
+
+# iOS / Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+/Client/build/
+*.xcarchive
+*.dSYM*
+*.ipa
+*.xcresult
+.build/
+GoogleService-Info.plist
+*.p12
+*.p8
+*.mobileprovision

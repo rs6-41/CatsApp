@@ -1,0 +1,96 @@
+{
+  "fill" : {
+    "solid" : "srgb:1.00000,1.00000,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "blend-mode" : "hard-light",
+          "fill" : {
+            "solid" : "display-p3:0.08387,0.12496,1.00000,1.00000"
+          },
+          "glass" : false,
+          "hidden" : false,
+          "image-name" : "Pasted Graphic 1.heic",
+          "name" : "Pasted Graphic 1",
+          "position" : {
+            "scale" : 1.21,
+            "translation-in-points" : [
+              -17.828125,
+              11.6484375
+            ]
+          }
+        },
+        {
+          "hidden" : false,
+          "image-name" : "Pasted Graphic 1 2.heic",
+          "name" : "Pasted Graphic 1 2",
+          "position" : {
+            "scale" : 0.56,
+            "translation-in-points" : [
+              169.640625,
+              315.6953125
+            ]
+          }
+        },
+        {
+          "hidden" : false,
+          "image-name" : "Pasted Graphic 2.heic",
+          "name" : "face",
+          "position" : {
+            "scale" : 0.69,
+            "translation-in-points" : [
+              -2.6953125,
+              -20.359375
+            ]
+          }
+        },
+        {
+          "image-name" : "Pasted Graphic 2.png",
+          "name" : "Pasted Graphic 2",
+          "position" : {
+            "scale" : 0.7,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "hidden" : false,
+          "image-name" : "Pasted Graphic 1 2.heic",
+          "name" : "Pasted Graphic 1 2",
+          "position" : {
+            "scale" : 0.56,
+            "translation-in-points" : [
+              -127.4765625,
+              -266.1484375
+            ]
+          }
+        }
+      ],
+      "position" : {
+        "scale" : 0.9,
+        "translation-in-points" : [
+          0,
+          0
+        ]
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

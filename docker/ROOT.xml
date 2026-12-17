@@ -1,0 +1,6 @@
+<Context>
+  <Parameter name="DB_URL" value="jdbc:mysql://db:3306/" />
+  <Parameter name="DB_NAME" value="catsapp_dev" />
+  <Parameter name="DB_USER" value="catsapp" />
+  <Parameter name="DB_PASS" value="${DB_PASS}" />
+</Context>

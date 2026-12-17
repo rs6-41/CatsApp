@@ -1,0 +1,35 @@
+services:
+  # MySQLを起動
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: catsapp_dev
+      MYSQL_USER: catsapp
+      MYSQL_PASSWORD: ${DB_PASS:?Set DB_PASS in .env}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      TZ: Asia/Tokyo
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -h 127.0.0.1 -u catsapp catsapp_dev -e 'SELECT 1 FROM status'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  # DockerfileからAPIをビルドする
+  api:
+    build: .
+    environment:
+      DB_PASS: ${DB_PASS:?Set DB_PASS in .env}
+      IMAGE_BASE_URL: ${IMAGE_BASE_URL:-http://localhost:8080/images}
+      CATALINA_OPTS: -Dorg.apache.tomcat.util.digester.PROPERTY_SOURCE=org.apache.tomcat.util.digester.EnvironmentPropertySource
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - images:/var/www/images
+volumes:
+  mysql-data:
+  images:

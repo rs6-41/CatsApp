@@ -1,0 +1,13 @@
+# 全ファイルを除外する。
+**
+# Maven 設定と Java ソースを含める。
+!Backend/
+!Backend/pom.xml
+!Backend/src/
+!Backend/src/main/
+!Backend/src/main/java/
+!Backend/src/main/java/*/
+!Backend/src/main/java/**/*.java
+# Tomcat の設定を含める。
+!docker/
+!docker/ROOT.xml
